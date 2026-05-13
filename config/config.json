@@ -1,0 +1,101 @@
+{
+  "bot": {
+    "name": "OwO Grinder Bot",
+    "version": "2.0.0",
+    "prefix": "!",
+    "mode": "balanced"
+  },
+  "discord": {
+    "intents": [
+      "Guilds",
+      "GuildMessages",
+      "MessageContent",
+      "DirectMessages"
+    ],
+    "partials": [
+      "Channel",
+      "Message"
+    ]
+  },
+  "grinding": {
+    "strategies": {
+      "safe": {
+        "huntEnabled": true,
+        "battleEnabled": false,
+        "prayEnabled": true,
+        "curseEnabled": false,
+        "gambleEnabled": false,
+        "minDelay": 1500,
+        "maxDelay": 3500
+      },
+      "balanced": {
+        "huntEnabled": true,
+        "battleEnabled": true,
+        "prayEnabled": true,
+        "curseEnabled": true,
+        "gambleEnabled": true,
+        "minDelay": 800,
+        "maxDelay": 2500
+      },
+      "aggressive": {
+        "huntEnabled": true,
+        "battleEnabled": true,
+        "prayEnabled": true,
+        "curseEnabled": true,
+        "gambleEnabled": true,
+        "minDelay": 400,
+        "maxDelay": 1200
+      }
+    }
+  },
+  "gambling": {
+    "enabled": true,
+    "minBalance": 50000,
+    "maxBetPercentage": 10,
+    "profitTarget": 100000,
+    "stopLossPercentage": 30,
+    "adaptiveBetting": true
+  },
+  "quests": {
+    "enabled": true,
+    "autoClaim": true,
+    "prioritizeHighProfit": true
+  },
+  "animals": {
+    "autoSellCommon": true,
+    "keepRare": true,
+    "sacrificeDuplicates": true,
+    "rarityFilter": [
+      "common",
+      "uncommon"
+    ]
+  },
+  "daily": {
+    "enabled": true,
+    "tasks": [
+      "daily",
+      "vote",
+      "cookie",
+      "lootbox"
+    ]
+  },
+  "antiDetection": {
+    "enabled": true,
+    "randomTypingDelay": true,
+    "randomPauses": true,
+    "activityVariation": true,
+    "emergencyStop": true
+  },
+  "logging": {
+    "level": "info",
+    "logCommands": true,
+    "colors": true,
+    "maxLogs": 1000
+  },
+  "monitoring": {
+    "statsInterval": 3600000,
+    "healthCheck": 300000,
+    "memoryThreshold": 500,
+    "cpuThreshold": 80
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+config.json
+*.log
+logs/
+stats/
+dist/
+build/
+.DS_Store
+*.pid
+*.seed
+*.pid.lock
+.vscode/
+.idea/
